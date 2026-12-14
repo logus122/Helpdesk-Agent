@@ -1,0 +1,31 @@
+[
+  {
+    "book_id": "BK01",
+    "title": "Dandadan - Tập 29",
+    "category": "Manga",
+    "price": 45000,
+    "stock": 12
+  },
+  {
+    "book_id": "BK02",
+    "title": "Dandadan - Tập 30",
+    "category": "Manga",
+    "price": 45000,
+    "stock": 0,
+    "note": "Chưa phát hành, dự kiến mở bán tháng 01/2027"
+  },
+  {
+    "book_id": "BK03",
+    "title": "Chainsaw Man - Tập 15",
+    "category": "Manga",
+    "price": 50000,
+    "stock": 5
+  },
+  {
+    "book_id": "BK04",
+    "title": "Nhà Giả Kim",
+    "category": "Tiểu thuyết",
+    "price": 79000,
+    "stock": 20
+  }
+]

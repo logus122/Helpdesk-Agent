@@ -1,0 +1,26 @@
+{
+  "HB1001": {
+    "customer_name": "Nguyễn Minh Anh",
+    "phone": "0901234567",
+    "items": ["Dandadan - Tập 29", "Chainsaw Man - Tập 15"],
+    "total_amount": 95000,
+    "status": "shipping",
+    "estimated_delivery": "2026-12-16"
+  },
+  "HB1002": {
+    "customer_name": "Trần Hoàng Nam",
+    "phone": "0912345678",
+    "items": ["Nhà Giả Kim"],
+    "total_amount": 79000,
+    "status": "delivered",
+    "estimated_delivery": "2026-12-10"
+  },
+  "HB3005": {
+    "customer_name": "Lê Thu Thảo",
+    "phone": "0987654321",
+    "items": ["Dandadan - Tập 29 (Bản Đặc Biệt)"],
+    "total_amount": 120000,
+    "status": "delivered",
+    "estimated_delivery": "2026-12-12"
+  }
+}
